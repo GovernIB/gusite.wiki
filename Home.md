@@ -11,3 +11,5 @@ Podem trobar més informació sobre GUSITE classificada en els següents punts:<
 
 
 Esquema GUSITE:
+
+![Formulari Web Generat](https://raw.githubusercontent.com/GovernIB/gusite/binaris/wiki_Attachments/Introducció/attachment/esquema_gusite.png)
