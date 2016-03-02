@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 Manuals
 =======
 Fitxer   | Descripci&oacute;
